@@ -1,0 +1,15 @@
+# Colour theme shared by all three web apps (Streamlit reads this file automatically).
+# Red brand palette (Prudential / OCBC style) on a white page for high contrast.
+[theme]
+base = "light"
+primaryColor = "#DA291C"              # brand red: buttons, links, selected items
+backgroundColor = "#FFFFFF"           # white page
+secondaryBackgroundColor = "#F4F4F5"  # sidebar and input boxes (light grey)
+textColor = "#1A1A1A"                 # near-black text
+font = "sans serif"
+
+[server]
+maxUploadSize = 50
+
+[client]
+toolbarMode = "minimal"     # hide the developer "Deploy" button and menu
